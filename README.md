@@ -2,28 +2,6 @@
 
 # Visual RAG & Multimodal Document Intelligence Engine
 
-**IIT Bombay WiDS 6.0 Guided Project** | 6 Weeks | Python | Google Colab / Kaggle (Free Tier)
-
-## Why This Project?
-
-Standard Retrieval-Augmented Generation (RAG) pipelines follow a familiar recipe: run OCR or a PDF parser to dump pages into plain text, split that text into fixed-size chunks, embed the chunks, and retrieve the top-$k$ matches.
-
-That pipeline breaks as soon as documents look like real-world knowledge—research papers, financial reports, engineering manuals, and slide decks:
-
-- **Charts & Plots:** Trends, axis values, and legends vanish or turn into disordered labels.
-- **Multi-Column Tables:** Row/column alignment collapses into unreadable token soup.
-- **Equations & Diagrams:** Mathematical notation (`\frac`, subscripts, Greek symbols) and architecture schematics are stripped or garbled.
-- **Context Splits:** Splitting across arbitrary character boundaries separates captions from figures and headers from rows.
-
-In this project, you will build the classic text-RAG baseline first, systematically document where and why it fails, and then replace it piece by piece with a **vision-native multimodal document intelligence system**:
-
-1. **Patch-level visual retrieval** (ColPali / ColQwen) directly over page images—no brittle OCR required.
-2. **Vision-Language Model (VLM) reasoning** with **exact bounding-box visual grounding** back to the source region.
-3. **Anti-hallucination verification** using claim-level faithfulness checks and strict abstention when evidence is missing.
-4. **Quantitative benchmarking** comparing flat Text-RAG against Verified Visual RAG, shipped inside an interactive web app (Streamlit / Gradio).
-
----
-
 ## 6-Week Roadmap
 
 > **Note:** This repository starts with **Week 1** unlocked. Modules for **Weeks 2–6** unlock progressively each week as we move through the guided project.
