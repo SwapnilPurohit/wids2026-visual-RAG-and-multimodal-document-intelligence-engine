@@ -1,0 +1,39 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Cache & logs
+.cache/
+*.log
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Hugging Face / model weights / local vector indices
+*.faiss
+*.index
+models/
+huggingface_cache/
+
+# Local environment secrets
+.env
+.env.local
