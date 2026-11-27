@@ -1,4 +1,4 @@
-![Project Banner](assets/banner.png)
+![Project Banner](assets/banner.jpg)
 
 # Visual RAG & Multimodal Document Intelligence Engine
 
@@ -43,7 +43,7 @@ In this project, you will build the classic text-RAG baseline first, systematica
 
 ```text
 .
-├── assets/                 # Project visual assets (drop banner.png here)
+├── assets/                 # Project visual assets (banner.jpg)
 ├── week-1/
 │   ├── README.md           # Week 1 learning guide, curated readings & milestone
 │   ├── starter_text_rag.ipynb  # Colab-ready baseline Text-RAG notebook
